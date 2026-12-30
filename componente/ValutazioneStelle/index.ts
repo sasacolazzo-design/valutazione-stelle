@@ -21,7 +21,7 @@ export class ValutazioneStelle
         "font-size:32px;border:none;background:none;cursor:pointer;color:#b86e00";
 
       stella.addEventListener("click", () => {
-        this.valore = i;
+        this.valore = this.valore === i ? 0 : i;
         this.disegna();
         notifyOutputChanged(); // avvisa l'app
       });
